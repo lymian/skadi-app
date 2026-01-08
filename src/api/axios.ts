@@ -5,6 +5,7 @@ const API_BASE_URL =
   import.meta.env.VITE_API_URL ||
   "https://skadi-backend-production.up.railway.app";
 
+//const API_BASE_URL = "http://localhost:8080";
 const api = axios.create({
   baseURL: API_BASE_URL,
   headers: {
